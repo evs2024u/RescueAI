@@ -91,5 +91,3 @@ RescueAI/
 - `POST /api/blood-requests` - Create Blood Request (Hospitals Only)
 - `GET /api/user/nearby` - Find nearby donors using geo-coordinates
 
-## 🛡️ License
-Distributed under the MIT License. See `LICENSE` for more information.
